@@ -1,41 +1,77 @@
 {
-  "checked": "2026-12-05T23:30:02.098106+00:00",
+  "checked": "2026-12-05T23:41:09.295677+00:00",
   "sources": {
     "laliga": {
       "count": 12,
-      "ok": true
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "45-day horizon; independent completeness unverified",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "epl": {
       "count": 43,
-      "ok": true
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "45-day horizon; independent completeness unverified",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "ucl": {
       "count": 15,
-      "ok": true
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "Knockout metadata coverage unverified",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "spurs": {
-      "count": 59,
-      "ok": true
+      "count": 60,
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "Regular-season schedule; postseason coverage unverified",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "messi": {
       "count": 0,
-      "ok": true
+      "ok": true,
+      "coverage": "empty_unverified",
+      "limitations": "Team fixtures only; participation and competition completeness unverified",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "tennis": {
       "count": 0,
-      "ok": true
+      "ok": true,
+      "coverage": "empty_unverified",
+      "limitations": "Match coverage unverified; empty feed is not proof of no matches",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "ufc": {
-      "count": 44,
-      "ok": true
+      "count": 18,
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "Card sections only; bout lists unavailable",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "squash": {
       "count": 19,
-      "ok": true
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "Tournament dates only",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     },
     "marathons": {
       "count": 8,
-      "ok": true
+      "ok": true,
+      "coverage": "partial",
+      "limitations": "Race dates only; elite starts unverified",
+      "last_success": "2026-12-05T23:41:09.295677+00:00",
+      "last_attempt": "2026-12-05T23:41:09.295677+00:00"
     }
   }
 }
