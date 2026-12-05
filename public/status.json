@@ -1,0 +1,41 @@
+{
+  "checked": "2026-12-05T23:30:02.098106+00:00",
+  "sources": {
+    "laliga": {
+      "count": 12,
+      "ok": true
+    },
+    "epl": {
+      "count": 43,
+      "ok": true
+    },
+    "ucl": {
+      "count": 15,
+      "ok": true
+    },
+    "spurs": {
+      "count": 59,
+      "ok": true
+    },
+    "messi": {
+      "count": 0,
+      "ok": true
+    },
+    "tennis": {
+      "count": 0,
+      "ok": true
+    },
+    "ufc": {
+      "count": 44,
+      "ok": true
+    },
+    "squash": {
+      "count": 19,
+      "ok": true
+    },
+    "marathons": {
+      "count": 8,
+      "ok": true
+    }
+  }
+}

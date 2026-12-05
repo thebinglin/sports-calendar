@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Personal Sports Calendar//EN
+X-WR-CALNAME:squash
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+SUMMARY:Steel City Open 2027
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270308
+DTSTAMP:20261205T232452Z
+UID:23de8dddab41e0533ee0f9186d7373ad68195885a76113a620efd5868b14d06c@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Pittsburgh\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sindh Open 2026
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261205T232452Z
+UID:29ea71f51f1012066769e49c1c440103a323287d7db66f0f2b8cdad973c77e21@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Karachi\, PAK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Milwaukee Hong Kong Squash Open 2026
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261205T232452Z
+UID:30ae80b2dbe3cae7f1e4b9a934e39cf483abb4471b2e220dfe70093d238f4081@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Zealand Open 2027
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20261205T232452Z
+UID:33a9e3640be9a00663ac5fc0944078ab392980722845dc2d2f4caa2137a5eb77@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Palmerston North\, NZL
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JSW Indian Open 2027
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270214
+DTSTAMP:20261205T232452Z
+UID:459c34b912af5f6c809cb929b881fc0bc1228de6310eaca84d97ce9ae13bde36@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Mumbai\, IND
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:McMillan Goodfellow Classic 2027
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270221
+DTSTAMP:20261205T232452Z
+UID:45ab92392202fa36dd6ac90f800ab1dcea6340e7e3224488356aef6323ac6394@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Toronto\, CAN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karachi Open 2027
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270116
+DTSTAMP:20261205T232452Z
+UID:48edd942e53f12a7e08fdefab510f86bb2471cf878e3391eaf4dc53269ea2698@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Karachi\, PAK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Squash On Fire Open 2027
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261205T232452Z
+UID:55ab013576d6e7396296bc5ecb7b06b2aabe6c679d86c66418e12e4f117f75d2@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Washington\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Australian Open 2027
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20261205T232452Z
+UID:5e32c8c2331b6e7cd5b869e78b7e50afbba63bd6080a69a232e04176795ab033@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Brisbane\, AUS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AirSprint Private Aviation Canadian Men's Open 2027
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+DTSTAMP:20261205T232452Z
+UID:69cc925a20deaa3786138c1e9b2ac1ba169e494fd8ae009c19546047b9ace9d2@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Calgary\, CAN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:El Gouna International Squash Open 2027
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270424
+DTSTAMP:20261205T232452Z
+UID:6e9803c062952caecd3bce156633ece223b523eb7af0aac9a89321ff83edcee2@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:El Gouna\, EGY
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Squash in the Land 2027
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20261205T232452Z
+UID:7173a33fe35112e9f11d2fe30efa8df839c7910c1ea00fde34d15f77a18ec5c2@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Cleveland\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sprott Tournament of Champions 2027 presented by Crowd Street
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20261205T232452Z
+UID:87edb4028c842f2c7af2b81ca516c03d4dcd4b3e66102d451595563e06c9e080@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:New York City\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DR 21 Motor City Open 2027
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261205T232452Z
+UID:94fac3f6c8610c52ada01a671c548d6e0128908c171e6e97b2c4cbb89c75ecb6@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Detroit\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Champion Fiberglass Texas Open 2027
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270215
+DTSTAMP:20261205T232452Z
+UID:b672c539bf76076171d05dbe5f72403a1188c9b13dc2234aaf8c6b36a78d8569@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Houston\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grasshopper Cup 2027
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20261205T232452Z
+UID:bdd5641e8a6adaca8571557740ea606dbd0cd9634595a220bb2b92e69338592a@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Zürich\, SUI
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cincinnati Gaynor Cup 2027
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+DTSTAMP:20261205T232452Z
+UID:e62d7428795f0895aa123a09dd971239584342625788feb2245ccc615fb98c8b@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Cincinnati\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Windy City Open 2027 Presented by the Walter Family
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270318
+DTSTAMP:20261205T232452Z
+UID:ed76498e7e69e8af8c77a2ab9788b47843582f0cc36f7391080ca7e6d04aec70@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Chicago\, IL\, USA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:British Open 2027
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20261205T232452Z
+UID:f68478421ff75b36d819307b6e5bc66c56bed7bd61ece14e107d21e473a4fa6a@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Tournament dates\; individual match times not available from t
+ his adapter.
+LOCATION:Birmingham\, ENG
+END:VEVENT
+END:VCALENDAR
