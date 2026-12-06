@@ -14,12 +14,12 @@ def parse_draw(html, url, name, location, today):
     for group in draw.select('.gender_tabs'):
         classes=group.get('class',[])
         gender='Women' if 'womens' in classes else 'Men' if 'mens' in classes else None
-        if not gender: continue
+        if gender != 'Men': continue
         for rnd in group.select('.round'):
             heading=rnd.select_one('.round-heading')
             if not heading: continue
             label=heading.get_text(' ',strip=True)
-            if not re.fullmatch(r'round\s+(?:[2-9]|[1-9][0-9]+)|quarter\s*finals?|semi\s*finals?|finals?|group stage',label,re.I): continue
+            if not re.fullmatch(r'quarter[\s-]*finals?|semi[\s-]*finals?|finals?',label,re.I): continue
             for i,m in enumerate(rnd.select('.match')):
                 players=m.select('.match-player')
                 names=[p.get('title','').strip() for p in players]
