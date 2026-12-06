@@ -543,17 +543,6 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Frost Bank Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Antonio Spurs vs Toronto Raptors
-DTSTART:20261203T010000Z
-DTEND:20261203T033000Z
-DTSTAMP:20261205T234109Z
-UID:dcc4a2bb06d7b6c72f07b5f2f5bd7c633f88d0fc01b7c8e980a86b8741dd3743@perso
- nal-sports
-SEQUENCE:1
-DESCRIPTION:Estimated duration\; start time from source.
-LOCATION:Frost Bank Center
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Toronto Raptors vs San Antonio Spurs
 DTSTART:20261217T003000Z
 DTEND:20261217T030000Z
