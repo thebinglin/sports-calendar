@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-06T13:56:39.589052+00:00",
+  "checked": "2026-12-06T21:49:01.831812+00:00",
   "sources": {
     "laliga": {
       "count": 12,
@@ -30,16 +30,16 @@
       "ok": true,
       "coverage": "partial",
       "limitations": "Regular-season schedule; postseason coverage unverified",
-      "last_success": "2026-12-06T13:56:39.589052+00:00",
-      "last_attempt": "2026-12-06T13:56:39.589052+00:00"
+      "last_success": "2026-12-06T21:49:01.831812+00:00",
+      "last_attempt": "2026-12-06T21:49:01.831812+00:00"
     },
     "messi": {
       "count": 0,
       "ok": true,
       "coverage": "empty_unverified",
       "limitations": "Team fixtures only; participation and competition completeness unverified",
-      "last_success": "2026-12-06T13:56:39.589052+00:00",
-      "last_attempt": "2026-12-06T13:56:39.589052+00:00"
+      "last_success": "2026-12-06T21:49:01.831812+00:00",
+      "last_attempt": "2026-12-06T21:49:01.831812+00:00"
     },
     "tennis": {
       "count": 0,
@@ -54,16 +54,16 @@
       "ok": true,
       "coverage": "partial",
       "limitations": "Card sections only; bout lists unavailable",
-      "last_success": "2026-12-06T13:56:39.589052+00:00",
-      "last_attempt": "2026-12-06T13:56:39.589052+00:00"
+      "last_success": "2026-12-06T21:49:01.831812+00:00",
+      "last_attempt": "2026-12-06T21:49:01.831812+00:00"
     },
     "squash": {
-      "count": 17,
+      "count": 18,
       "ok": true,
       "coverage": "partial",
       "limitations": "Individual matches from round 2; venue-local time assumption; unknown times TBC; coverage not independently verified",
-      "last_success": "2026-12-06T13:56:39.589052+00:00",
-      "last_attempt": "2026-12-06T13:56:39.589052+00:00"
+      "last_success": "2026-12-06T21:49:01.831812+00:00",
+      "last_attempt": "2026-12-06T21:49:01.831812+00:00"
     },
     "marathons": {
       "count": 8,

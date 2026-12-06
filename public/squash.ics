@@ -216,4 +216,17 @@ DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
  l.
 LOCATION:Karachi\, PAK
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yee Xian Siow vs Karim El Hammamy — Sindh Open 2026 (Men\, Round
+  2)
+DTSTART:20261207T121500Z
+DTEND:20261207T131500Z
+DTSTAMP:20261206T214901Z
+UID:f92e171c4105d4d1e9fe1cb7ac9d6edfd5be02269d82cc89440f76306116492a@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
+ l.
+LOCATION:Karachi\, PAK
+END:VEVENT
 END:VCALENDAR
