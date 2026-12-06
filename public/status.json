@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05T23:42:16.572865+00:00",
+  "checked": "2026-12-06T00:29:23.126250+00:00",
   "sources": {
     "laliga": {
       "count": 12,
@@ -58,12 +58,12 @@
       "last_attempt": "2026-12-05T23:42:16.572865+00:00"
     },
     "squash": {
-      "count": 19,
+      "count": 2,
       "ok": true,
       "coverage": "partial",
-      "limitations": "Tournament dates only",
-      "last_success": "2026-12-05T23:42:16.572865+00:00",
-      "last_attempt": "2026-12-05T23:42:16.572865+00:00"
+      "limitations": "Individual matches from round 2; venue-local time assumption; unknown times TBC; coverage not independently verified",
+      "last_success": "2026-12-06T00:29:23.126250+00:00",
+      "last_attempt": "2026-12-06T00:29:23.126250+00:00"
     },
     "marathons": {
       "count": 8,

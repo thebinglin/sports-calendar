@@ -1,3 +1,4 @@
+from sources.psa_matches import parse_draw
 import json, re, hashlib, logging, os, sys
 from core.policy import normalize, knockout as is_knockout, due, interval, LIMITATIONS
 from datetime import datetime, date, timedelta, timezone
@@ -248,7 +249,7 @@ def ufc():
   if isinstance(start,datetime) and 'main card' in title.lower():end=start+timedelta(hours=3)
   yield event('ufc:'+str(e['uid']),title,start,end,notes='Estimated end time; full bout list unavailable.')
 
-def squash():
+def squash_tournaments():
  soup=BeautifulSoup(get(PSA).text,'html.parser'); found=0
  for tr in soup.select('tr'):
   cells=tr.find_all('td'); text=tr.get_text(' ',strip=True)
@@ -264,8 +265,22 @@ def squash():
   if end<start:end=end.replace(year=year+1)
   if end<TODAY:continue
   link=cells[1].find('a',href=True); key=urljoin(PSA,link['href']) if link else name
-  found+=1; yield event('psa:'+key,name,start,end+timedelta(days=1),notes='Tournament dates; individual match times not available from this adapter.',location=cells[2].get_text(' ',strip=True))
+  found+=1; yield (key,name,start,end,cells[2].get_text(' ',strip=True))
  if not found:raise ValueError('No identifiable PSA tournament rows; inspect source markup')
+
+def squash():
+    tournaments=list(squash_tournaments())
+    windows=[(datetime.combine(a,datetime.min.time(),timezone.utc)-timedelta(hours=14),datetime.combine(b+timedelta(days=1),datetime.min.time(),timezone.utc)+timedelta(hours=12)) for _,_,a,b,_ in tournaments]
+    rows=[]
+    for url,name,a,b,location in tournaments:
+        if a>TODAY+timedelta(days=7): continue
+        if not url.startswith(PSA.split('/tournaments/')[0]+'/tournament/'): continue
+        for key,title,start,end,notes,loc in parse_draw(get(url).text,url,name,location,TODAY):
+            rows.append(event(key,title,start,end,notes=notes,location=loc))
+    tmp=OUT/'squash_windows.tmp'
+    tmp.write_text(json.dumps([[a.isoformat(),b.isoformat()] for a,b in windows]))
+    tmp.replace(OUT/'squash_windows.json')
+    return rows
 
 def marathons():
  soup=BeautifulSoup(get(MAR).text,'html.parser'); found=set()
@@ -283,10 +298,10 @@ def marathons():
    found.add(city);yield event(f'marathon:{city}:{start.year}',city+' Marathon'+(' (candidate)' if city=='Shanghai' else ' - elite women' if city=='London' and start.year==2027 else ''),start,end,notes='Race date; elite start time not verified.')
  if not found:raise ValueError('No marathon dates parsed')
 
-SOURCES={'laliga':lambda:games('soccer/esp.1','laliga'),'epl':lambda:games('soccer/eng.1','epl'),'ucl':lambda:games('soccer/uefa.champions','ucl'),'spurs':lambda:games('basketball/nba','spurs'),'messi':messi,'tennis':tennis,'ufc':ufc,'squash':squash,'marathons':marathons}
+SOURCES={'laliga':lambda:games('soccer/esp.1','laliga'),'epl':lambda:games('soccer/eng.1','epl'),'ucl':lambda:games('soccer/uefa.champions','ucl'),'spurs':lambda:games('basketball/nba','spurs'),'messi':messi,'ufc':ufc,'squash':squash,'marathons':marathons}
 def publish(name,rows):
  path=OUT/(name+'.ics'); unique={str(e['uid']):e for e in rows}
- if not unique and path.exists() and name not in ('tennis','messi','ucl'):raise ValueError('Unexpected empty feed; retaining previous copy')
+ if not unique and path.exists() and name not in ('tennis','messi','ucl','squash'):raise ValueError('Unexpected empty feed; retaining previous copy')
  old={}
  if path.exists():old={str(e['uid']):e for e in Calendar.from_ical(path.read_bytes()).walk('VEVENT')}
  cal=Calendar();cal.add('prodid','-//Personal Sports Calendar//EN');cal.add('version','2.0');cal.add('x-wr-calname',name);cal.add('x-published-ttl','PT1H')
@@ -301,6 +316,12 @@ def publish(name,rows):
  payload=cal.to_ical(); Calendar.from_ical(payload); tmp=path.with_suffix('.tmp');tmp.write_bytes(payload);tmp.replace(path)
  return len(unique)
 def refresh_interval(name):
+ if name=='squash':
+  try:
+   windows=[(datetime.fromisoformat(a),datetime.fromisoformat(b)) for a,b in json.loads((OUT/'squash_windows.json').read_text())]
+   return interval(name,NOW,windows)
+  except (OSError,ValueError): return .5
+
  path=OUT/(name+'.ics')
  windows=[]
  try:

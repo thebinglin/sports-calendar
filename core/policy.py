@@ -3,7 +3,7 @@ import unicodedata
 from datetime import datetime, timedelta
 
 INTERVALS = dict(laliga=6,epl=6,ucl=6,spurs=3,messi=6,tennis=1,ufc=3,squash=1,marathons=24)
-LIMITATIONS = dict(messi='Team fixtures only; participation and competition completeness unverified',tennis='Match coverage unverified; empty feed is not proof of no matches',squash='Tournament dates only',ufc='Card sections only; bout lists unavailable',marathons='Race dates only; elite starts unverified',ucl='Knockout metadata coverage unverified',laliga='45-day horizon; independent completeness unverified',epl='45-day horizon; independent completeness unverified',spurs='Regular-season schedule; postseason coverage unverified')
+LIMITATIONS = dict(messi='Team fixtures only; participation and competition completeness unverified',tennis='Match coverage unverified; empty feed is not proof of no matches',squash='Individual matches from round 2; venue-local time assumption; unknown times TBC; coverage not independently verified',ufc='Card sections only; bout lists unavailable',marathons='Race dates only; elite starts unverified',ucl='Knockout metadata coverage unverified',laliga='45-day horizon; independent completeness unverified',epl='45-day horizon; independent completeness unverified',spurs='Regular-season schedule; postseason coverage unverified')
 
 def normalize(s):
     return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())
