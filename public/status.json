@@ -1,21 +1,21 @@
 {
-  "checked": "2026-12-06T00:30:13.685458+00:00",
+  "checked": "2026-12-06T04:17:44.232498+00:00",
   "sources": {
     "laliga": {
       "count": 12,
       "ok": true,
       "coverage": "partial",
       "limitations": "45-day horizon; independent completeness unverified",
-      "last_success": "2026-12-06T00:30:13.685458+00:00",
-      "last_attempt": "2026-12-06T00:30:13.685458+00:00"
+      "last_success": "2026-12-06T04:17:44.232498+00:00",
+      "last_attempt": "2026-12-06T04:17:44.232498+00:00"
     },
     "epl": {
       "count": 42,
       "ok": true,
       "coverage": "partial",
       "limitations": "45-day horizon; independent completeness unverified",
-      "last_success": "2026-12-06T00:30:13.685458+00:00",
-      "last_attempt": "2026-12-06T00:30:13.685458+00:00"
+      "last_success": "2026-12-06T04:17:44.232498+00:00",
+      "last_attempt": "2026-12-06T04:17:44.232498+00:00"
     },
     "ucl": {
       "count": 21,
@@ -62,8 +62,8 @@
       "ok": true,
       "coverage": "partial",
       "limitations": "Individual matches from round 2; venue-local time assumption; unknown times TBC; coverage not independently verified",
-      "last_success": "2026-12-06T00:30:13.685458+00:00",
-      "last_attempt": "2026-12-06T00:30:13.685458+00:00"
+      "last_success": "2026-12-06T04:17:44.232498+00:00",
+      "last_attempt": "2026-12-06T04:17:44.232498+00:00"
     },
     "marathons": {
       "count": 8,
