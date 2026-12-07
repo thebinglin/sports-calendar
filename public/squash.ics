@@ -17,6 +17,19 @@ DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue
 LOCATION:Hong Kong\, CHN
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Muhammad Asim Khan vs Noor Zaman — Sindh Open 2026 (Men\, Quarte
+ r final)
+DTSTART:20261208T074500Z
+DTEND:20261208T084500Z
+DTSTAMP:20261207T141246Z
+UID:3f99223f7d9e543a2da97e1312e7472b99cb3cd190ef819b6b96fa1663ab885e@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
+ l.
+LOCATION:Karachi\, PAK
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mostafa Asal vs Diego Elias — Milwaukee Hong Kong Squash Open 20
  26 (Men\, Semi final) — Time TBC
 DTSTART;VALUE=DATE:20261205
@@ -28,6 +41,19 @@ SEQUENCE:0
 DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
  timezone unknown.
 LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joachim Chuah vs Yahya Elnawasany — Sindh Open 2026 (Men\, Quart
+ er final)
+DTSTART:20261208T104500Z
+DTEND:20261208T114500Z
+DTSTAMP:20261207T141246Z
+UID:6bf461e640605376184efd6e06537a3af265fe732fece1ddab7817074328df2a@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
+ l.
+LOCATION:Karachi\, PAK
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Victor Crouin vs Diego Elias — Milwaukee Hong Kong Squash Open 2
@@ -93,5 +119,31 @@ SEQUENCE:0
 DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
  timezone unknown.
 LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eain Yow Ng vs Moustafa Elsirty — Sindh Open 2026 (Men\, Quarter
+  final)
+DTSTART:20261208T091500Z
+DTEND:20261208T101500Z
+DTSTAMP:20261207T141246Z
+UID:d0fc59e5adfda3fed000aa37b75ae7ea6d921003b2b753b2ff83c7dbfa905544@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
+ l.
+LOCATION:Karachi\, PAK
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mohamed Sharaf vs Yee Xian Siow — Sindh Open 2026 (Men\, Quarter
+  final)
+DTSTART:20261208T121500Z
+DTEND:20261208T131500Z
+DTSTAMP:20261207T141246Z
+UID:fd0a615f8b70ee82331072d1b05a341697e4bbb91bad598448ff27716edab3fc@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
+ l.
+LOCATION:Karachi\, PAK
 END:VEVENT
 END:VCALENDAR
