@@ -4,12 +4,90 @@ PRODID:-//Personal Sports Calendar//EN
 X-WR-CALNAME:squash
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+SUMMARY:Mostafa Asal vs Abhay Singh — Milwaukee Hong Kong Squash Open 20
+ 26 (Men\, Quarter final) — Time TBC
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+DTSTAMP:20261207T004206Z
+UID:30a5463fe70ece5e24254620deda2d2b8e0455131b350fda5d9fe09f801287d0@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mostafa Asal vs Diego Elias — Milwaukee Hong Kong Squash Open 20
+ 26 (Men\, Semi final) — Time TBC
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T004206Z
+UID:439a7a06dae3c01e6c1eb55ba4196a09d81d372a165dcadd0f28b89f417c8f9a@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Victor Crouin vs Diego Elias — Milwaukee Hong Kong Squash Open 2
+ 026 (Men\, Quarter final) — Time TBC
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+DTSTAMP:20261207T004206Z
+UID:71d169728bbb83720df22fe8160e311cac7451ef8b709fe99470fa9f491f51f2@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mostafa Asal vs Paul Coll — Milwaukee Hong Kong Squash Open 2026
   (Men\, Final) — Time TBC
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 DTSTAMP:20261206T002923Z
 UID:737f94509c3785027c9683ac9ea5db02661e6c8a4e84d587a3f5e7623e20ca5b@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mohamad Zakaria vs Paul Coll — Milwaukee Hong Kong Squash Open 2
+ 026 (Men\, Semi final) — Time TBC
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T004206Z
+UID:93bbe11ae4fe7719658af863a0d42ea01e100967eeeae050b6f0c1a5cd929831@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Karim Gawad vs Mohamad Zakaria — Milwaukee Hong Kong Squash Open
+  2026 (Men\, Quarter final) — Time TBC
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T004206Z
+UID:99ac40c4f362cc2d87bf5895ece15c4d6bee2a6194fbd975ba127d50bcd5136c@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Youssef Ibrahim vs Paul Coll — Milwaukee Hong Kong Squash Open 2
+ 026 (Men\, Quarter final) — Time TBC
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T004206Z
+UID:c8a3142f30ed0ac242733babcc71b6d5d027a22ec63b09332cbb19183f3ef124@perso
  nal-sports
 SEQUENCE:0
 DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
