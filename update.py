@@ -1,4 +1,5 @@
 from sources.psa_matches import parse_draw
+from core.reconcile import preserve_time, recent_unresolved
 import json, re, hashlib, logging, os, sys
 from core.policy import normalize, knockout as is_knockout, due, interval, LIMITATIONS
 from datetime import datetime, date, timedelta, timezone
@@ -44,7 +45,7 @@ def scoreboard(path, days=120, chunk=14):
     else:
         queries = [
             f"{TODAY + timedelta(days=i):%Y%m%d}"
-            for i in range(-2, min(days, 45) + 1)
+            for i in range(-7, min(days, 45) + 1)
         ]
 
     for query in queries:
@@ -143,7 +144,7 @@ def games(path, kind):
 
             start = dt(c.get("date") or item["date"])
 
-            if start.date() < TODAY - timedelta(days=2):
+            if start.date() < TODAY - timedelta(days=7):
                 continue
 
             key = "espn:" + str(c.get("id") or item["id"])
@@ -219,7 +220,7 @@ def tennis():
                 start = dt(c.get("date") or c["startDate"])
 
                 if not (
-                    TODAY - timedelta(days=2)
+                    TODAY - timedelta(days=7)
                     <= start.date()
                     <= TODAY + timedelta(days=21)
                 ):
@@ -245,7 +246,7 @@ def ufc():
   if isinstance(start,datetime) and start.tzinfo: start=start.astimezone(timezone.utc)
   if isinstance(end,datetime) and end.tzinfo: end=end.astimezone(timezone.utc)
   if isinstance(start,datetime) and start.tzinfo is None:raise ValueError('Floating UFC time')
-  if isinstance(start,datetime) and start < NOW-timedelta(days=2):continue
+  if isinstance(start,datetime) and start < NOW-timedelta(days=7):continue
   if isinstance(start,datetime) and 'main card' in title.lower():end=start+timedelta(hours=3)
   yield event('ufc:'+str(e['uid']),title,start,end,notes='Estimated end time; full bout list unavailable.')
 
@@ -263,7 +264,7 @@ def squash_tournaments():
   if not m or not y:continue
   a,d,b,f=m.groups(); year=int(y[1]); start=datetime.strptime(f'{year} {a} {d}','%Y %b %d').date(); end=datetime.strptime(f'{year} {b} {f}','%Y %b %d').date()
   if end<start:end=end.replace(year=year+1)
-  if end<TODAY:continue
+  if end<TODAY-timedelta(days=7):continue
   link=cells[1].find('a',href=True); key=urljoin(PSA,link['href']) if link else name
   found+=1; yield (key,name,start,end,cells[2].get_text(' ',strip=True))
  if not found:raise ValueError('No identifiable PSA tournament rows; inspect source markup')
@@ -294,7 +295,7 @@ def marathons():
    if not m or not year:continue
    start=datetime.strptime(f'{m[1]} {m[2]} {year[0]}','%d %B %Y').date(); end=start+timedelta(days=1)
    if city=='London' and re.search(r'24\s*(?:and|&|–|-)\s*25',text):start=start.replace(day=24);end=start+timedelta(days=2)
-   if start<TODAY:continue
+   if start<TODAY-timedelta(days=7):continue
    found.add(city);yield event(f'marathon:{city}:{start.year}',city+' Marathon'+(' (candidate)' if city=='Shanghai' else ' - elite women' if city=='London' and start.year==2027 else ''),start,end,notes='Race date; elite start time not verified.')
  if not found:raise ValueError('No marathon dates parsed')
 
@@ -308,6 +309,7 @@ def publish(name,rows):
  for uid,e in sorted(unique.items()):
   prev=old.get(uid)
   if prev:
+   e=preserve_time(prev,e)
    fields=['summary','dtstart','dtend','description','location']; same=all(str(prev.get(k))==str(e.get(k)) for k in fields)
    e.add('sequence',int(prev.get('sequence',0))+(not same))
    if same:e['dtstamp']=prev['dtstamp']
@@ -316,6 +318,8 @@ def publish(name,rows):
  payload=cal.to_ical(); Calendar.from_ical(payload); tmp=path.with_suffix('.tmp');tmp.write_bytes(payload);tmp.replace(path)
  return len(unique)
 def refresh_interval(name):
+ if recent_unresolved(OUT/(name+'.ics'), NOW):
+  return .5 if name in ('squash','ufc','spurs','messi') else 2
  if name=='squash':
   try:
    windows=[(datetime.fromisoformat(a),datetime.fromisoformat(b)) for a,b in json.loads((OUT/'squash_windows.json').read_text())]
@@ -345,13 +349,14 @@ def main():
  except (OSError,ValueError): report={}
  failed=False
  for name,source in SOURCES.items():
+  if name=='tennis':continue
   if args.source and name not in args.source:continue
   previous=report.get(name,{})
   if not args.force and not args.source and (OUT/(name+'.ics')).exists() and due(previous.get('last_attempt',previous.get('last_success')),NOW,refresh_interval(name)) is False:continue
   print('Updating '+name,flush=True)
   try:
    rows=list(source()); count=publish(name,rows)
-   report[name]={'count':count,'ok':True,'coverage':'partial' if count else 'empty_unverified','limitations':LIMITATIONS[name],'last_success':NOW.isoformat(),'last_attempt':NOW.isoformat()}
+   report[name]={'count':count,'ok':True,'coverage':'partial' if count else 'empty_unverified','limitations':LIMITATIONS[name],'unresolved_times':sum(not isinstance(e.decoded('dtstart'),datetime) for e in Calendar.from_ical((OUT/(name+'.ics')).read_bytes()).walk('VEVENT')),'last_success':NOW.isoformat(),'last_attempt':NOW.isoformat()}
    print(f'{name}: {count} events',flush=True)
   except Exception as exc:
    logging.exception(name);report[name]={**previous,'ok':False,'error':str(exc),'last_attempt':NOW.isoformat(),'coverage':'stale','limitations':LIMITATIONS[name]};failed=True

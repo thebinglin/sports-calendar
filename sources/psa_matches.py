@@ -30,7 +30,7 @@ def parse_draw(html, url, name, location, today):
                 match=re.search(r'(\d{1,2} [A-Za-z]{3} \d{4})(?:\s*•\s*(\d{2}:\d{2}))?',raw)
                 if not match: continue
                 day=datetime.strptime(match[1],'%d %b %Y').date()
-                if day<today: continue
+                if day<today-timedelta(days=7): continue
                 start=day
                 if zone and match[2] and match[2]!='00:00':
                     start=datetime.strptime(match[1]+' '+match[2],'%d %b %Y %H:%M').replace(tzinfo=ZoneInfo(zone)).astimezone(timezone.utc)
