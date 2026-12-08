@@ -4,6 +4,19 @@ PRODID:-//Personal Sports Calendar//EN
 X-WR-CALNAME:squash
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+SUMMARY:Eain Yow Ng vs Noor Zaman — Sindh Open 2026 (Men\, Semi final) 
+ — Time TBC
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261208T145445Z
+UID:04f71f14af75d744768e1c94d386f55bd2871a5969a68b6e8e825be8294e2dda@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Karachi\, PAK
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mostafa Asal vs Abhay Singh — Milwaukee Hong Kong Squash Open 20
  26 (Men\, Quarter final) — Time TBC
 DTSTART;VALUE=DATE:20261203
@@ -106,6 +119,19 @@ SEQUENCE:0
 DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
  timezone unknown.
 LOCATION:Hong Kong\, CHN
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mohamed Sharaf vs Yahya Elnawasany — Sindh Open 2026 (Men\, Semi
+  final) — Time TBC
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261208T145445Z
+UID:b11c5c9b09428340f953a4a9fab329680c96ba51fa0f3f45b7b996d7277ca50c@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
+ timezone unknown.
+LOCATION:Karachi\, PAK
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Youssef Ibrahim vs Paul Coll — Milwaukee Hong Kong Squash Open 2
