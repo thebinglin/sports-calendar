@@ -92,6 +92,17 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Intuit Dome
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Boston Celtics vs San Antonio Spurs
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+DTSTAMP:20261209T133810Z
+UID:136976f6a27053fd6838dc58bd33f89807ccb93bc336f971a454c666aded9ff2@perso
+ nal-sports
+SEQUENCE:0
+DESCRIPTION:Estimated duration\; start time from source.
+LOCATION:Hinkle Fieldhouse
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cleveland Cavaliers vs San Antonio Spurs
 DTSTART:20261216T010000Z
 DTEND:20261216T033000Z
