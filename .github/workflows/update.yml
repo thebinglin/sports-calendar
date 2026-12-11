@@ -33,6 +33,9 @@ jobs:
       - id: refresh
         run: python update.py ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         continue-on-error: true
+      - name: Refresh special events
+        run: python special_events.py
+        continue-on-error: true
       - run: |
           git config user.name 'calendar-bot'
           git config user.email 'calendar-bot@users.noreply.github.com'

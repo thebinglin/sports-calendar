@@ -1,0 +1,32 @@
+[
+  {
+    "id": "boxing:fury-joshua:2026",
+    "title": "Tyson Fury vs Anthony Joshua — Main card",
+    "start": "2026-12-11T23:00:00+00:00",
+    "hours": 4,
+    "source": "https://www.netflix.com/tudum/articles/tyson-fury-vs-anthony-joshua-faq",
+    "note": "Main card start; exact main-event ring walk not confirmed. Duration estimated."
+  },
+  {
+    "id": "fifa:u17:2026:final",
+    "title": "FIFA U17 World Cup — Final",
+    "start": "2026-12-13T16:00:00+00:00",
+    "hours": 3,
+    "source": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/match-schedule-revealed",
+    "note": "Official scheduled kickoff; duration estimated."
+  },
+  {
+    "id": "fifa:wwc:2027:final",
+    "title": "FIFA Women’s World Cup — Final",
+    "start": "2027-07-25",
+    "source": "https://gpcustomersupportfwwc2027.tickets.fifa.com/hc/en-gb/articles/38858740996509-3-When-and-where-will-the-opening-match-and-the-final-match-of-the-FIFA-Women-s-World-Cup-Brazil-2027-be-held",
+    "note": "Venue-local date; time TBC."
+  },
+  {
+    "id": "cycling:tour:2027:final",
+    "title": "Tour de France — Final stage",
+    "start": "2027-07-25",
+    "source": "https://www.letour.fr/en/overall-route",
+    "note": "Venue-local date; time TBC."
+  }
+]
