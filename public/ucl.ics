@@ -213,4 +213,31 @@ UID:f1ec824a6dad179c22dbec386cdadca7bf929f37e8cce50c837db86673d07aa0@perso
 SEQUENCE:0
 LOCATION:San Siro
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⭐ FIFA U17 World Cup — Final
+DTSTART:20261213T160000Z
+DTEND:20261213T190000Z
+DTSTAMP:20261211T085621Z
+UID:0dae9112caa410866082ceac8d00b3a3852b67120a3f4d797fbcc16dd5e4f0e3@speci
+ al-sports
+SEQUENCE:0
+DESCRIPTION:Official scheduled kickoff\; duration estimated.\nSource: http
+ s://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/match
+ -schedule-revealed
+X-MARQUEE-TEAMS:
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:⭐ FIFA Women’s World Cup — Final
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20261211T085621Z
+UID:2d6459e754f53fc8b1c66707c866855a5936ca58454f9e75aa22af5d5b34fdcd@speci
+ al-sports
+SEQUENCE:0
+DESCRIPTION:Venue-local date\; time TBC.\nSource: https://gpcustomersuppor
+ tfwwc2027.tickets.fifa.com/hc/en-gb/articles/38858740996509-3-When-and-whe
+ re-will-the-opening-match-and-the-final-match-of-the-FIFA-Women-s-World-Cu
+ p-Brazil-2027-be-held
+X-MARQUEE-TEAMS:
+END:VEVENT
 END:VCALENDAR

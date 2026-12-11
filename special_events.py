@@ -7,7 +7,7 @@ UTC=timezone.utc
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'public'
 BASE='https://site.api.espn.com/apis/site/v2/sports/'
-LEAGUES={'soccer/fifa.world.u17':'FIFA U17 World Cup','soccer/fifa.world.u20':'FIFA U20 World Cup','soccer/fifa.world':'FIFA World Cup','soccer/fifa.wwc':'FIFA Women’s World Cup','basketball/nba':'NBA'}
+LEAGUES={'soccer/fifa.world.u17':'FIFA U17 World Cup','soccer/fifa.world.u20':'FIFA U20 World Cup','soccer/fifa.world':'FIFA World Cup','soccer/fifa.wwc':'FIFA Women’s World Cup','basketball/nba':'NBA','soccer/eng.fa':'FA Cup','soccer/eng.league_cup':'English League Cup','soccer/esp.copa_del_rey':'Copa del Rey','soccer/esp.super_cup':'Spanish Super Cup','soccer/uefa.euro':'UEFA Euro','soccer/conmebol.america':'Copa América','soccer/fifa.cwc':'FIFA Club World Cup','basketball/fiba':'FIBA Basketball'}
 
 def norm(s): return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())
 def fetch(path, **params):
@@ -17,7 +17,7 @@ def parse_event(league,e):
     c=(e.get('competitions') or [{}])[0]
     stage=' '.join([str(x.get('headline','')) for x in c.get('notes',[])]+[str(c.get('series',{}).get('title','')),str(c.get('type',{}).get('text',''))])
     if league=='basketball/nba':
-        if not re.search(r'\b(?:nba )?finals\b',stage,re.I) or not re.search(r'\bgame [17]\b',stage,re.I): return None
+        if not (re.search(r'\b(?:nba )?finals\b',stage,re.I) and re.search(r'\bgame [1-7]\b',stage,re.I) or re.search(r'\bgame 7\b',stage,re.I) or re.search(r'nba cup.*(?:final|championship)|championship game',stage,re.I) and not re.search(r'semi|quarter',stage,re.I)): return None
         if re.search(r'if necessary|if needed|if required',stage,re.I): return None
     elif not re.search(r'\bfinal\b',stage,re.I) or re.search(r'semi|quarter|third.place|round of',stage,re.I): return None
     status=c.get('status',e.get('status',{})).get('type',{})
@@ -30,7 +30,7 @@ def parse_event(league,e):
     start=datetime.fromisoformat(c['date'].replace('Z','+00:00'))
     if start.tzinfo is None: return None
     if c.get('timeValid') is False or e.get('timeValid') is False: return None
-    title=LEAGUES[league]+' — '+('Game '+re.search(r'\bgame ([17])\b',stage,re.I)[1] if league=='basketball/nba' else 'Final')
+    title=LEAGUES[league]+' — '+(('Game '+re.search(r'\bgame ([1-7])\b',stage,re.I)[1]+' — '+' vs '.join(names) if re.search(r'\bgame ([1-7])\b',stage,re.I) else 'Cup Final') if league=='basketball/nba' else 'Final')
     return {'id':league+':'+str(e['id']),'title':title,'start':start.astimezone(UTC).isoformat(),'teams':names,'source':'https://www.espn.com/','hours':3,'note':'Scheduled start; duration estimated.'}
 
 def startval(s): return datetime.fromisoformat(s.replace('Z','+00:00')) if 'T' in s else date.fromisoformat(s)
@@ -48,11 +48,11 @@ def dedup(rows,existing):
 
 def publish(rows):
     from icalendar import Calendar,Event
-    p=OUT/'special.ics'; old={}
+    p=OUT/'marquee-master.cache'; old={}
     if p.exists(): old={str(e['uid']):e for e in Calendar.from_ical(p.read_bytes()).walk('VEVENT')}
     cal=Calendar(); cal.add('version','2.0'); cal.add('prodid','-//Personal Sports Special Events//EN'); cal.add('x-wr-calname','Sports – Special Events'); cal.add('x-published-ttl','PT1H')
     for r in rows:
-        e=Event(); uid=hashlib.sha256(r['id'].encode()).hexdigest()+'@special-sports'; a=startval(r['start']); e.add('uid',uid); e.add('summary',r['title']); e.add('dtstart',a); e.add('dtend',a+timedelta(hours=r.get('hours',3)) if isinstance(a,datetime) else a+timedelta(days=1)); e.add('description',r.get('note','')+'\nSource: '+r['source']); e.add('dtstamp',datetime.now(UTC)); prev=old.get(uid); same=prev is not None and all(str(e.get(k))==str(prev.get(k)) for k in ('summary','dtstart','dtend','description')); e.add('sequence',int(prev.get('sequence',0))+(not same) if prev is not None else 0)
+        e=Event(); uid=hashlib.sha256(r['id'].encode()).hexdigest()+'@special-sports'; a=startval(r['start']); e.add('uid',uid); e.add('summary',r['title']); e.add('x-marquee-teams','|'.join(r.get('teams',[]))); e.add('dtstart',a); e.add('dtend',a+timedelta(hours=r.get('hours',3)) if isinstance(a,datetime) else a+timedelta(days=1)); e.add('description',r.get('note','')+'\nSource: '+r['source']); e.add('dtstamp',datetime.now(UTC)); prev=old.get(uid); same=prev is not None and all(str(e.get(k))==str(prev.get(k)) for k in ('summary','dtstart','dtend','description')); e.add('sequence',int(prev.get('sequence',0))+(not same) if prev is not None else 0)
         if same: e['dtstamp']=prev['dtstamp']
         cal.add_component(e)
     tmp=p.with_suffix('.tmp'); tmp.write_bytes(cal.to_ical()); Calendar.from_ical(tmp.read_bytes()); tmp.replace(p)
@@ -63,7 +63,7 @@ def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--offline',action='store_true'); ap.add_argument('--force',action='store_true'); args=ap.parse_args()
     OUT.mkdir(exist_ok=True); now=datetime.now(UTC); today=now.date(); state=OUT/'special-status.json'; cache=OUT/'special-cache.json'
     previous=json.loads(state.read_text()) if state.exists() else {}
-    if not args.offline and not args.force and previous.get('checked') and now-datetime.fromisoformat(previous['checked'])<timedelta(hours=23): return
+    if (OUT/'marquee-master.cache').exists() and not args.offline and not args.force and previous.get('checked') and now-datetime.fromisoformat(previous['checked'])<timedelta(hours=23): return
     seeds=json.loads((ROOT/'special-confirmed.json').read_text()); rows=json.loads(cache.read_text()) if cache.exists() else []; byid={r['id']:r for r in rows}; errors=[]; successes=0
     if not args.offline:
         # Single-day queries avoid ESPN date-range failures. Scan near-term dates only.
@@ -99,6 +99,7 @@ def main():
     for p in OUT.glob('*.ics'):
         if p.stem=='special': continue
         for e in Calendar.from_ical(p.read_bytes()).walk('VEVENT'):
+            if str(e.get('uid','')).endswith('@special-sports'): continue
             a=e.decoded('dtstart'); d=a.astimezone(ZoneInfo('Australia/Sydney')).date() if isinstance(a,datetime) and a.tzinfo else a.date() if isinstance(a,datetime) else a; existing.append((str(e.get('summary','')),d))
     # Prefer structured timed entries over curated date-only entries, retaining seed UID.
     for seed in seeds:
