@@ -1,0 +1,14 @@
+[
+  {
+    "id": "boxing:fury-joshua:2026",
+    "title": "Tyson Fury vs Anthony Joshua \u2014 Main card",
+    "start": "2026-12-11T23:00:00+00:00",
+    "teams": [
+      "Tyson Fury",
+      "Anthony Joshua"
+    ],
+    "source": "https://www.netflix.com/tudum/articles/tyson-fury-vs-anthony-joshua-faq",
+    "note": "Main card start; exact main-event ring walk not confirmed. Duration estimated.",
+    "hours": 4
+  }
+]

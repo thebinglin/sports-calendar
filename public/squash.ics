@@ -30,19 +30,6 @@ DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue
 LOCATION:Karachi\, PAK
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mostafa Asal vs Abhay Singh — Milwaukee Hong Kong Squash Open 20
- 26 (Men\, Quarter final) — Time TBC
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261207T004206Z
-UID:30a5463fe70ece5e24254620deda2d2b8e0455131b350fda5d9fe09f801287d0@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
- timezone unknown.
-LOCATION:Hong Kong\, CHN
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Muhammad Asim Khan vs Noor Zaman — Sindh Open 2026 (Men\, Quarte
  r final)
 DTSTART:20261208T074500Z
@@ -80,19 +67,6 @@ SEQUENCE:0
 DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
  l.
 LOCATION:Karachi\, PAK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Victor Crouin vs Diego Elias — Milwaukee Hong Kong Squash Open 2
- 026 (Men\, Quarter final) — Time TBC
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261207T004206Z
-UID:71d169728bbb83720df22fe8160e311cac7451ef8b709fe99470fa9f491f51f2@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
- timezone unknown.
-LOCATION:Hong Kong\, CHN
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mostafa Asal vs Paul Coll — Milwaukee Hong Kong Squash Open 2026
