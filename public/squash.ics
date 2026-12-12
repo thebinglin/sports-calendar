@@ -95,19 +95,6 @@ DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue
 LOCATION:Hong Kong\, CHN
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Karim Gawad vs Mohamad Zakaria — Milwaukee Hong Kong Squash Open
-  2026 (Men\, Quarter final) — Time TBC
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261207T004206Z
-UID:99ac40c4f362cc2d87bf5895ece15c4d6bee2a6194fbd975ba127d50bcd5136c@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
- timezone unknown.
-LOCATION:Hong Kong\, CHN
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mohamed Sharaf vs Yahya Elnawasany — Sindh Open 2026 (Men\, Semi
   final) — Time TBC
 DTSTART;VALUE=DATE:20261209
@@ -119,19 +106,6 @@ SEQUENCE:0
 DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
  timezone unknown.
 LOCATION:Karachi\, PAK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Youssef Ibrahim vs Paul Coll — Milwaukee Hong Kong Squash Open 2
- 026 (Men\, Quarter final) — Time TBC
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261207T004206Z
-UID:c8a3142f30ed0ac242733babcc71b6d5d027a22ec63b09332cbb19183f3ef124@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
- timezone unknown.
-LOCATION:Hong Kong\, CHN
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Eain Yow Ng vs Moustafa Elsirty — Sindh Open 2026 (Men\, Quarter
