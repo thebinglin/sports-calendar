@@ -1,14 +1,14 @@
 {
-  "checked": "2026-12-14T10:59:52.386128+00:00",
+  "checked": "2026-12-15T08:36:59.222371+00:00",
   "sources": {
     "laliga": {
-      "count": 13,
+      "count": 12,
       "ok": true,
       "coverage": "partial",
       "limitations": "45-day horizon; independent completeness unverified",
       "unresolved_times": 6,
-      "last_success": "2026-12-13T23:44:24.545207+00:00",
-      "last_attempt": "2026-12-13T23:44:24.545207+00:00"
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "epl": {
       "count": 43,
@@ -16,8 +16,8 @@
       "coverage": "partial",
       "limitations": "45-day horizon; independent completeness unverified",
       "unresolved_times": 0,
-      "last_success": "2026-12-14T10:59:52.386128+00:00",
-      "last_attempt": "2026-12-14T10:59:52.386128+00:00"
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "ucl": {
       "count": 34,
@@ -25,8 +25,8 @@
       "coverage": "partial",
       "limitations": "Knockout metadata coverage unverified",
       "unresolved_times": 0,
-      "last_success": "2026-12-13T23:44:24.545207+00:00",
-      "last_attempt": "2026-12-13T23:44:24.545207+00:00"
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "spurs": {
       "count": 59,
@@ -34,8 +34,8 @@
       "coverage": "partial",
       "limitations": "Regular-season schedule; postseason coverage unverified",
       "unresolved_times": 0,
-      "last_success": "2026-12-14T10:59:52.386128+00:00",
-      "last_attempt": "2026-12-14T10:59:52.386128+00:00"
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "messi": {
       "count": 0,
@@ -43,8 +43,8 @@
       "coverage": "empty_unverified",
       "limitations": "Team fixtures only; participation and competition completeness unverified",
       "unresolved_times": 0,
-      "last_success": "2026-12-14T10:59:52.386128+00:00",
-      "last_attempt": "2026-12-14T10:59:52.386128+00:00"
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "tennis": {
       "count": 0,
@@ -60,17 +60,17 @@
       "coverage": "partial",
       "limitations": "Card sections only; bout lists unavailable",
       "unresolved_times": 0,
-      "last_success": "2026-12-14T10:59:52.386128+00:00",
-      "last_attempt": "2026-12-14T10:59:52.386128+00:00"
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "squash": {
-      "count": 8,
+      "count": 7,
       "ok": true,
       "coverage": "partial",
       "limitations": "Mens individual matches from quarterfinals; venue-local time assumption; unknown times TBC; coverage not independently verified",
-      "unresolved_times": 4,
-      "last_success": "2026-12-13T23:44:24.545207+00:00",
-      "last_attempt": "2026-12-13T23:44:24.545207+00:00"
+      "unresolved_times": 3,
+      "last_success": "2026-12-15T08:36:59.222371+00:00",
+      "last_attempt": "2026-12-15T08:36:59.222371+00:00"
     },
     "marathons": {
       "count": 8,

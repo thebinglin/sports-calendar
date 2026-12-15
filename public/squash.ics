@@ -56,19 +56,6 @@ DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
 LOCATION:Karachi\, PAK
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mostafa Asal vs Paul Coll — Milwaukee Hong Kong Squash Open 2026
-  (Men\, Final) — Time TBC
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DTSTAMP:20261206T002923Z
-UID:737f94509c3785027c9683ac9ea5db02661e6c8a4e84d587a3f5e7623e20ca5b@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
- timezone unknown.
-LOCATION:Hong Kong\, CHN
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mohamed Sharaf vs Yahya Elnawasany — Sindh Open 2026 (Men\, Semi
   final) — Time TBC
 DTSTART;VALUE=DATE:20261209
