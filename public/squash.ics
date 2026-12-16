@@ -30,32 +30,6 @@ DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue
 LOCATION:Karachi\, PAK
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Muhammad Asim Khan vs Noor Zaman — Sindh Open 2026 (Men\, Quarte
- r final)
-DTSTART:20261208T074500Z
-DTEND:20261208T084500Z
-DTSTAMP:20261207T141246Z
-UID:3f99223f7d9e543a2da97e1312e7472b99cb3cd190ef819b6b96fa1663ab885e@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
- l.
-LOCATION:Karachi\, PAK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Joachim Chuah vs Yahya Elnawasany — Sindh Open 2026 (Men\, Quart
- er final)
-DTSTART:20261208T104500Z
-DTEND:20261208T114500Z
-DTSTAMP:20261207T141246Z
-UID:6bf461e640605376184efd6e06537a3af265fe732fece1ddab7817074328df2a@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
- l.
-LOCATION:Karachi\, PAK
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mohamed Sharaf vs Yahya Elnawasany — Sindh Open 2026 (Men\, Semi
   final) — Time TBC
 DTSTART;VALUE=DATE:20261209
@@ -66,32 +40,6 @@ UID:b11c5c9b09428340f953a4a9fab329680c96ba51fa0f3f45b7b996d7277ca50c@perso
 SEQUENCE:0
 DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
  timezone unknown.
-LOCATION:Karachi\, PAK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eain Yow Ng vs Moustafa Elsirty — Sindh Open 2026 (Men\, Quarter
-  final)
-DTSTART:20261208T091500Z
-DTEND:20261208T101500Z
-DTSTAMP:20261207T141246Z
-UID:d0fc59e5adfda3fed000aa37b75ae7ea6d921003b2b753b2ff83c7dbfa905544@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
- l.
-LOCATION:Karachi\, PAK
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mohamed Sharaf vs Yee Xian Siow — Sindh Open 2026 (Men\, Quarter
-  final)
-DTSTART:20261208T121500Z
-DTEND:20261208T131500Z
-DTSTAMP:20261207T141246Z
-UID:fd0a615f8b70ee82331072d1b05a341697e4bbb91bad598448ff27716edab3fc@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Estimated duration: 60 minutes. Source time assumed venue-loca
- l.
 LOCATION:Karachi\, PAK
 END:VEVENT
 END:VCALENDAR
