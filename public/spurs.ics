@@ -598,17 +598,6 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Frost Bank Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Memphis Grizzlies vs San Antonio Spurs
-DTSTART:20261209T023000Z
-DTEND:20261209T050000Z
-DTSTAMP:20261206T135639Z
-UID:ed4176bd11bd626c90cb78d25797a6b46feae6feaeb6d4c7d7aca9505644002d@perso
- nal-sports
-SEQUENCE:1
-DESCRIPTION:Estimated duration\; start time from source.
-LOCATION:FedExForum
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Antonio Spurs vs Charlotte Hornets
 DTSTART:20270128T010000Z
 DTEND:20270128T033000Z

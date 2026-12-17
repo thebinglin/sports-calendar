@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-16T22:46:08.523948+00:00",
+  "checked": "2026-12-17T02:50:57.583874+00:00",
   "sources": {
     "laliga": {
       "count": 12,
@@ -29,13 +29,13 @@
       "last_attempt": "2026-12-16T22:46:08.523948+00:00"
     },
     "spurs": {
-      "count": 59,
+      "count": 58,
       "ok": true,
       "coverage": "partial",
       "limitations": "Regular-season schedule; postseason coverage unverified",
       "unresolved_times": 0,
-      "last_success": "2026-12-16T22:46:08.523948+00:00",
-      "last_attempt": "2026-12-16T22:46:08.523948+00:00"
+      "last_success": "2026-12-17T02:50:57.583874+00:00",
+      "last_attempt": "2026-12-17T02:50:57.583874+00:00"
     },
     "messi": {
       "count": 0,
