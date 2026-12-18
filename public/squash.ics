@@ -3,17 +3,4 @@ VERSION:2.0
 PRODID:-//Personal Sports Calendar//EN
 X-WR-CALNAME:squash
 X-PUBLISHED-TTL:PT1H
-BEGIN:VEVENT
-SUMMARY:Eain Yow Ng vs Yahya Elnawasany — Sindh Open 2026 (Men\, Final) 
- — Time TBC
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261209T133810Z
-UID:2d3164fca66d9648ad5d8be4ca206a23b953b651e8ff752a9d15a1ed5806464e@perso
- nal-sports
-SEQUENCE:0
-DESCRIPTION:Time TBC\; source time absent\, midnight placeholder or venue 
- timezone unknown.
-LOCATION:Karachi\, PAK
-END:VEVENT
 END:VCALENDAR
