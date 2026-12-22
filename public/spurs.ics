@@ -389,17 +389,6 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Frost Bank Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Antonio Spurs vs LA Clippers
-DTSTART:20261214T000000Z
-DTEND:20261214T023000Z
-DTSTAMP:20261205T234109Z
-UID:9cab51fc8fcab4486f9aaa3394dfd9e6060d3047c68cbb36ec29f15b3776e27f@perso
- nal-sports
-SEQUENCE:1
-DESCRIPTION:Estimated duration\; start time from source.
-LOCATION:Frost Bank Center
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dallas Mavericks vs San Antonio Spurs
 DTSTART:20270210T010000Z
 DTEND:20270210T033000Z
