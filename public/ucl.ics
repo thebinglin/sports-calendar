@@ -244,19 +244,6 @@ SEQUENCE:0
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⭐ FIFA U17 World Cup — Final
-DTSTART:20261213T160000Z
-DTEND:20261213T190000Z
-DTSTAMP:20261211T085621Z
-UID:0dae9112caa410866082ceac8d00b3a3852b67120a3f4d797fbcc16dd5e4f0e3@speci
- al-sports
-SEQUENCE:0
-DESCRIPTION:Official scheduled kickoff\; duration estimated.\nSource: http
- s://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/match
- -schedule-revealed
-X-MARQUEE-TEAMS:
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⭐ FIFA Women’s World Cup — Final
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
