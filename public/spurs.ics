@@ -224,17 +224,6 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Paycom Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:San Antonio Spurs vs Chicago Bulls
-DTSTART:20261219T010000Z
-DTEND:20261219T033000Z
-DTSTAMP:20261205T234109Z
-UID:729bd33e400d63cccbf55fc61c8d93a31f64acf6a5556e85f57474e992c195df@perso
- nal-sports
-SEQUENCE:1
-DESCRIPTION:Estimated duration\; start time from source.
-LOCATION:Frost Bank Center
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs San Antonio Spurs
 DTSTART:20270202T030000Z
 DTEND:20270202T053000Z
