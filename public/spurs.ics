@@ -59,17 +59,6 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Kaseya Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:New Orleans Pelicans vs San Antonio Spurs
-DTSTART:20261221T000000Z
-DTEND:20261221T023000Z
-DTSTAMP:20261205T234109Z
-UID:0d6fdc879ad7d1eb2ad60c613690a7d7be5fee1d10541914c5df2c77f0fd2d75@perso
- nal-sports
-SEQUENCE:1
-DESCRIPTION:Estimated duration\; start time from source.
-LOCATION:Smoothie King Center
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Antonio Spurs vs New York Knicks
 DTSTART:20270308T003000Z
 DTEND:20270308T030000Z
