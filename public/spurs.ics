@@ -378,17 +378,6 @@ DESCRIPTION:Estimated duration\; start time from source.
 LOCATION:Frost Bank Center
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Brooklyn Nets vs San Antonio Spurs
-DTSTART:20261224T003000Z
-DTEND:20261224T030000Z
-DTSTAMP:20261205T234109Z
-UID:af7f6f396347dbdceaba1031a15c3dce3e82d10e819e8dddf5995816bc18cf69@perso
- nal-sports
-SEQUENCE:1
-DESCRIPTION:Estimated duration\; start time from source.
-LOCATION:Barclays Center
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs San Antonio Spurs
 DTSTART:20270130T223000Z
 DTEND:20270131T010000Z
